@@ -1,11 +1,11 @@
-# GodaddyWrapper.Net
+# NeuralStock
 
 [![nuget](https://img.shields.io/nuget/vpre/GodaddyWrapper.svg)](https://www.nuget.org/packages/GodaddyWrapper)
-[![build](https://github.com/ahwm/GodaddyWrapper.Net/actions/workflows/build.yml/badge.svg)](https://github.com/ahwm/GodaddyWrapper.Net/actions/workflows/build.yml)
+[![build](https://github.com/ahwm/NeuralStock/actions/workflows/build.yml/badge.svg)](https://github.com/ahwm/NeuralStock/actions/workflows/build.yml)
 
 ## A Brief Intro
 
-GodaddyWrapper.NET is a .NET Wrapper for calling GoDaddy REST API.
+NeuralStock is a .NET Wrapper for calling GoDaddy REST API.
 
 [Visit GoDaddy Rest API Docs](https://developer.godaddy.com/doc)
 
@@ -74,7 +74,7 @@ catch (GodaddyException ex)
 
 ### 3.1.0
 
-- JSON Updates ([#48](https://github.com/ahwm/GodaddyWrapper.Net/pull/48) by [@dlmelendez](https://github.com/dlmelendez))
+- JSON Updates ([#48](https://github.com/ahwm/NeuralStock/pull/48) by [@dlmelendez](https://github.com/dlmelendez))
 
 ### 3.0.0
 
