@@ -1,4 +1,4 @@
-# automatework
+# chip-tinkerer
 
 [![nuget](https://img.shields.io/nuget/vpre/GodaddyWrapper.svg)](https://www.nuget.org/packages/GodaddyWrapper)
 [![build](https://github.com/ahwm/NeuralStock/actions/workflows/build.yml/badge.svg)](https://github.com/ahwm/NeuralStock/actions/workflows/build.yml)
